@@ -25,7 +25,7 @@
 		<spring-cloud.version>Greenwich.SR1</spring-cloud.version>
 		<testcontainers.version>1.10.6</testcontainers.version>
 		<swagger2.version>2.9.2</swagger2.version>
-		<logstash-logback.version>4.9</logstash-logback.version>
+		<logstash-logback.version>9.0</logstash-logback.version>
 
 		<flyway.url>jdbc:postgresql://localhost:5432/postgres</flyway.url>
 		<flyway.user>postgres</flyway.user>
